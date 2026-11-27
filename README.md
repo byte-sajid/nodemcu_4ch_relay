@@ -135,7 +135,6 @@ Requests include `X-API-Key` (or `Authorization: Bearer <key>` / `?key=<key>`).
 
 ### 1. Secrets Configuration (Git-Ignored)
 
-All credentials are kept out of source code in separate git-ignored files:
 
 ```bash
 # ESP8266 Firmware secrets
