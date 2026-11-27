@@ -1,0 +1,10 @@
+nodemcu_4ch_relay/secrets.h
+android_app/secrets.properties
+*.apk
+.gradle/
+build/
+.kotlin/
+local.properties
+.idea/
+.DS_Store
+*.zip
